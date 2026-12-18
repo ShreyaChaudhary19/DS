@@ -1,5 +1,3 @@
-# PRACTICAL 1: PYTHON BUILT-IN DATA TYPES
-
 # Taking input from user
 print("ENTER STUDENT DETAILS")
 

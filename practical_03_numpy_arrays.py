@@ -13,7 +13,7 @@
 import numpy
 
 arr = numpy.array([1, 2, 3, 4, 5])
-print("Example 1:")
+
 print(arr)
 
 
@@ -24,7 +24,7 @@ print(arr)
 import numpy as np
 
 arr = np.array([1, 2, 3, 4, 5])
-print("\nExample 2:")
+
 print(arr)
 
 
@@ -33,7 +33,7 @@ print(arr)
 # ---------------------------------------------------------
 
 arr = np.array([1, 2, 3, 4, 5])
-print("\nExample 3:")
+
 print(arr)
 print(type(arr))
 
@@ -43,7 +43,7 @@ print(type(arr))
 # ---------------------------------------------------------
 
 arr = np.array(42)
-print("\nExample 4:")
+
 print(arr)
 
 
@@ -52,7 +52,7 @@ print(arr)
 # ---------------------------------------------------------
 
 arr = np.array([1, 2, 3, 4, 5])
-print("\nExample 5:")
+
 print(arr)
 
 
@@ -61,7 +61,7 @@ print(arr)
 # ---------------------------------------------------------
 
 arr = np.array([[1, 2, 3], [4, 5, 6]])
-print("\nExample 6:")
+
 print(arr)
 
 
@@ -77,7 +77,7 @@ d = np.array([
     [[1, 2, 3], [4, 5, 6]]
 ])
 
-print("\nExample 7:")
+
 print("Dimensions of a:", a.ndim)
 print("Dimensions of b:", b.ndim)
 print("Dimensions of c:", c.ndim)
@@ -93,7 +93,7 @@ arr = np.array([
     [[1, 2, 3], [4, 5, 6]]
 ])
 
-print("\nExample 8:")
+
 print(arr)
 
 
@@ -102,7 +102,7 @@ print(arr)
 # ---------------------------------------------------------
 
 arr = np.array([1, 2, 3, 4])
-print("\nExample 9:")
+
 print(arr[0])
 
 
@@ -111,7 +111,7 @@ print(arr[0])
 # ---------------------------------------------------------
 
 arr = np.array([1, 2, 3, 4])
-print("\nExample 10:")
+
 print(arr[2] + arr[3])
 
 
@@ -124,7 +124,7 @@ arr = np.array([
     [6, 7, 8, 9, 10]
 ])
 
-print("\nExample 11:")
+
 print("2nd element on 1st row:", arr[0, 1])
 
 
@@ -137,7 +137,7 @@ arr = np.array([
     [6, 7, 8, 9, 10]
 ])
 
-print("\nExample 12:")
+
 print("5th element on 2nd row:", arr[1, 4])
 
 
@@ -151,7 +151,7 @@ arr = np.array([
     [[7, 8, 9], [10, 11, 12]]
 ])
 
-print("\nExample 13:")
+
 print(arr[0, 1, 2])
 
 
@@ -165,5 +165,5 @@ arr = np.array([
     [6, 7, 8, 9, 10]
 ])
 
-print("\nExample 14:")
+
 print("Last element from 2nd dim:", arr[1, -1])

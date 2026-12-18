@@ -33,13 +33,16 @@ height = 3
 print('hypotenuse of right triangle is:')
 print(np.hypot(base, height))
 
+
+
 import numpy as np
 first_array = np.array([1, 3, 5, 7])
 second_array = np.array([2, 4, 6, 8])
-
 # using the add() function
 result2 = np.add(first_array, second_array)
 print("Using the add() function:",result2)
+
+
 
 
 import numpy as np
@@ -165,6 +168,9 @@ print("Reciprocal:", result)
 result = np.ones_like(first_array)
 print("Ones Like:", result)
 
+
+
+
 # Python code demonstrate statistical function
 import numpy as np
 
@@ -203,6 +209,9 @@ print(np.var(weight))
 print('Average weight of the students: ')
 print(np.average(weight))
 
+
+
+
 # Python code to demonstrate bitwise-function
 import numpy as np
 
@@ -233,6 +242,8 @@ print(np.left_shift(even, 1))
 # right_shift
 print('right_shift of even no. array: ')
 print(np.right_shift(even, 1))
+
+
 
 # Import math library
 import math

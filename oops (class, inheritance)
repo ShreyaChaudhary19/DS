@@ -1,0 +1,255 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMur8LAw6pdJhUR8YGbQJR6",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/ShreyaChaudhary19/DS/blob/main/oops%20(class%2C%20inheritance)\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "p86vykyhMlBt",
+        "outputId": "e9a6cf82-0b5f-40a1-94b6-95722e693328"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Blu is 10 years old\n",
+            "Woo is 15 years old\n"
+          ]
+        }
+      ],
+      "source": [
+        "#Program code 1:\n",
+        "class Parrot:\n",
+        "    # class attribute\n",
+        "    name = \"\"\n",
+        "    age = 0\n",
+        "\n",
+        "# create parrot1 object\n",
+        "parrot1 = Parrot()\n",
+        "parrot1.name = \"Blu\"\n",
+        "parrot1.age = 10\n",
+        "\n",
+        "# create another object parrot2\n",
+        "parrot2 = Parrot()\n",
+        "parrot2.name = \"Woo\"\n",
+        "parrot2.age = 15\n",
+        "\n",
+        "# access attributes\n",
+        "print(f\"{parrot1.name} is {parrot1.age} years old\")\n",
+        "print(f\"{parrot2.name} is {parrot2.age} years old\")\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Program code 2:\n",
+        "class Dog:\n",
+        "\n",
+        "\t# class attribute\n",
+        "\tattr1 = \"mammal\"\n",
+        "\n",
+        "\t# Instance attribute\n",
+        "\tdef __init__(self, name):\n",
+        "\t\tself.name = name\n",
+        "\n",
+        "\tdef speak(self):\n",
+        "\t\tprint(\"My name is {}\".format(self.name))\n",
+        "\n",
+        "# Driver code\n",
+        "# Object instantiation\n",
+        "Rodger = Dog(\"Rodger\")\n",
+        "Tommy = Dog(\"Tommy\")\n",
+        "\n",
+        "# Accessing class methods\n",
+        "Rodger.speak()\n",
+        "Tommy.speak()\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Efdy5XNENXqh",
+        "outputId": "ba4dd847-9bf4-4a37-a8f9-5b88fb85e4c8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "My name is Rodger\n",
+            "My name is Tommy\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Problem for students:  Create a class of employee, the main attributes are name, phone, email, and EmpId.\n",
+        "#Methods can be any action related to the attributes, such as printing details of an employee or updating attributes values.\n",
+        "class Employee:\n",
+        "    # Constructor\n",
+        "    def __init__(self, name, phone, email, emp_id):\n",
+        "        self.name = name\n",
+        "        self.phone = phone\n",
+        "        self.email = email\n",
+        "        self.emp_id = emp_id\n",
+        "\n",
+        "    # Method to display employee details\n",
+        "    def display_details(self):\n",
+        "        print(\"Employee Details\")\n",
+        "        print(\"Name:\", self.name)\n",
+        "        print(\"Phone:\", self.phone)\n",
+        "        print(\"Email:\", self.email)\n",
+        "        print(\"Employee ID:\", self.emp_id)\n",
+        "\n",
+        "    # Method to update phone number\n",
+        "    def update_phone(self, new_phone):\n",
+        "        self.phone = new_phone\n",
+        "\n",
+        "    # Method to update email\n",
+        "    def update_email(self, new_email):\n",
+        "        self.email = new_email\n",
+        "\n",
+        "\n",
+        "# Creating an object\n",
+        "emp1 = Employee(\"Shreya\", \"9876543210\", \"shreya@gmail.com\", \"EMP101\")\n",
+        "\n",
+        "# Display details\n",
+        "emp1.display_details()\n",
+        "\n",
+        "# Updating attributes\n",
+        "emp1.update_phone(\"9123456780\")\n",
+        "emp1.update_email(\"shreya123@gmail.com\")\n",
+        "\n",
+        "print(\"\\nAfter Updating:\")\n",
+        "emp1.display_details()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "xFkQ8qdINmyl",
+        "outputId": "cb550224-825b-48bb-cec5-39f677872d7a"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Employee Details\n",
+            "Name: Shreya\n",
+            "Phone: 9876543210\n",
+            "Email: shreya@gmail.com\n",
+            "Employee ID: EMP101\n",
+            "\n",
+            "After Updating:\n",
+            "Employee Details\n",
+            "Name: Shreya\n",
+            "Phone: 9123456780\n",
+            "Email: shreya123@gmail.com\n",
+            "Employee ID: EMP101\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#Example: Inheritance in Python\n",
+        "#Code:\n",
+        "# Python code to demonstrate how parent constructors are called.\n",
+        "# parent class\n",
+        "class Person(object):\n",
+        "\t# __init__ is known as the constructor\n",
+        "\tdef __init__(self, name, idnumber):\n",
+        "\t\tself.name = name\n",
+        "\t\tself.idnumber = idnumber\n",
+        "\n",
+        "\tdef display(self):\n",
+        "\t\tprint(self.name)\n",
+        "\t\tprint(self.idnumber)\n",
+        "\n",
+        "\tdef details(self):\n",
+        "\t\tprint(\"My name is {}\".format(self.name))\n",
+        "\t\tprint(\"IdNumber: {}\".format(self.idnumber))\n",
+        "\n",
+        "# child class\n",
+        "class Employee(Person):\n",
+        "\tdef __init__(self, name, idnumber, salary, post):\n",
+        "\t\tself.salary = salary\n",
+        "\t\tself.post = post\n",
+        "\n",
+        "\t\t# invoking the __init__ of the parent class\n",
+        "\t\tPerson.__init__(self, name, idnumber)\n",
+        "\n",
+        "\tdef details(self):\n",
+        "\t\tprint(\"My name is {}\".format(self.name))\n",
+        "\t\tprint(\"IdNumber: {}\".format(self.idnumber))\n",
+        "\t\tprint(\"Post: {}\".format(self.post))\n",
+        "\n",
+        "\n",
+        "# creation of an object variable or an instance\n",
+        "a = Employee('Rahul', 886012, 200000, \"Intern\")\n",
+        "\n",
+        "# calling a function of the class Person using\n",
+        "# its instance\n",
+        "a.display()\n",
+        "a.details()\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rxnRNg_lOAm1",
+        "outputId": "fa6c3c42-2007-4c0e-95a1-082430d1501f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Rahul\n",
+            "886012\n",
+            "My name is Rahul\n",
+            "IdNumber: 886012\n",
+            "Post: Intern\n"
+          ]
+        }
+      ]
+    }
+  ]
+}

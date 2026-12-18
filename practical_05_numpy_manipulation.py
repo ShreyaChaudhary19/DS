@@ -1,17 +1,12 @@
 import numpy as np
-
 rows = int(input("Enter number of rows: "))
 columns = int(input("Enter number of columns: "))
-
 arr = np.random.random((rows, columns))
-
 print("Random array:")
 print(arr)
-
 print(arr[0][1])
 
 arr = np.random.random((4, 3))
-
 print(arr)
 
 arr=np.arange(50)
@@ -26,7 +21,6 @@ print(arr[32:])#(start:end)
 print(arr[:15])#(start:n-1)
 
 s = "Hello, Python!"
-
 print(s[0:5])#([start : end-1])
 
 arr=np.array([[20,25,30,35],[40,50,60,70],[45,48,51,54]])
@@ -63,25 +57,19 @@ print(arr)
 
 a = np.array([1, 2])
 b = np.array([3, 4])
-
 # Stack vertically to create a 2D array
 print(np.vstack((a, b)))
-
 #Stack horizontally
 print(np.hstack((a,b)))
 
 import numpy as np
-
 arr = np.array([1, 2, 3, 4, 5, 6, 7])
-
 # Split the array into 3 sub-arrays , it is used to get output in unequal parts
 result = np.array_split(arr, 3)
 print(result)
 
 import numpy as np
-
 arr = np.array([1, 2, 3, 4, 5, 6])
-
 # Split the array into 3 equal sub-arrays
 result = np.split(arr, 3)
 print(result)

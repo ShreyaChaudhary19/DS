@@ -26,7 +26,7 @@ parrot2.name = "Woo"
 parrot2.age = 15
 
 # access attributes
-print("PROGRAM 1: PARROT CLASS")
+#print("PROGRAM 1: PARROT CLASS")
 print(f"{parrot1.name} is {parrot1.age} years old")
 print(f"{parrot2.name} is {parrot2.age} years old")
 
@@ -52,7 +52,7 @@ Rodger = Dog("Rodger")
 Tommy = Dog("Tommy")
 
 # Accessing class methods
-print("\nPROGRAM 2: DOG CLASS")
+#print("\nPROGRAM 2: DOG CLASS")
 print("Rodger is a", Rodger.attr1)
 Rodger.speak()
 Tommy.speak()
@@ -67,7 +67,7 @@ Tommy.speak()
 # Its private contact fields demonstrate encapsulation.
 # ---------------------------------------------------------
 
-print("\nPROGRAM 3: EMPLOYEE CLASS")
+#print("\nPROGRAM 3: EMPLOYEE CLASS")
 
 emp1 = EmployeeRecord(
     "Shreya",
@@ -128,7 +128,7 @@ class Employee(Person):
 a = Employee("Rahul", 886012, 200000, "Intern")
 
 # Calling a function of the parent class using its instance
-print("\nPROGRAM 4: INHERITANCE")
+
 a.display()
 a.details()
 
@@ -138,7 +138,7 @@ a.details()
 # Person.details() and Employee.details() behave differently.
 # ---------------------------------------------------------
 
-print("\nPROGRAM 5: POLYMORPHISM")
+#print("\nPROGRAM 5: POLYMORPHISM")
 
 person1 = Person("Amit", 101)
 employee1 = Employee("Rahul", 886012, 200000, "Intern")
